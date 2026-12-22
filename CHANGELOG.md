@@ -1155,3 +1155,4 @@ NOTE: this release was yanked due to [#82].
 ---
 
 📡 free trading signals — daily picks → [https://194-242-56-10.sslip.io/m/gh](https://194-242-56-10.sslip.io/m/gh)
+- 2026-12-22: maintenance note
